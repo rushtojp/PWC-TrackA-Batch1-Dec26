@@ -16,5 +16,8 @@ Copilot scenario library
 
 https://adoption.microsoft.com/en-us/scenario-library/
 
+copilot prompt gallery
+
+https://adoption.microsoft.com/en-us/copilot/prompt-gallery/
 
 
